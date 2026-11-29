@@ -1,0 +1,7 @@
+pandas 3.0.2
+numpy 2.4.3
+matplotlib 3.11.1
+docx 1.2.0
+PIL 12.1.1
+lxml 6.0.2
+openpyxl 3.1.5
