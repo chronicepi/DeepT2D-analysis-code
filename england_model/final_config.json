@@ -1,0 +1,81 @@
+{
+  "config": {
+    "model": "deepsurv",
+    "hidden": 64,
+    "layers": 2,
+    "dropout": 0.1,
+    "act": "elu",
+    "lr": 0.003,
+    "weight_decay": 0.001,
+    "batch_size": 8192
+  },
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004
+  ],
+  "preprocess": {
+    "age": {
+      "lo": 40.0,
+      "hi": 69.0,
+      "mean": 56.415537365675604,
+      "sd": 8.105240084907752
+    },
+    "glycated_haemoglobin": {
+      "lo": 4.411556,
+      "hi": 6.332636000000001,
+      "mean": 5.356100362611171,
+      "sd": 0.3383721177200199
+    },
+    "glucose": {
+      "lo": 3.383,
+      "hi": 7.738,
+      "mean": 4.971250360922327,
+      "sd": 0.6237084204730614
+    },
+    "hdl_cholesterol": {
+      "lo": 0.747,
+      "hi": 2.716,
+      "mean": 1.4646093969192213,
+      "sd": 0.3752760297054375
+    },
+    "triglycerides": {
+      "lo": 0.484,
+      "hi": 6.125,
+      "mean": 1.7147019734960434,
+      "sd": 0.9658149171940313
+    },
+    "wbc": {
+      "lo": 3.39,
+      "hi": 13.065449999999837,
+      "mean": 6.819467932562002,
+      "sd": 1.7081225023192486
+    },
+    "BMI": {
+      "lo": 18.4375,
+      "hi": 43.873571999999974,
+      "mean": 27.12704196187843,
+      "sd": 4.4711533904547895
+    },
+    "waist": {
+      "lo": 63.0,
+      "hi": 128.0,
+      "mean": 89.58502975906731,
+      "sd": 12.833771290955452
+    }
+  },
+  "predictors": [
+    "age",
+    "sex_numeric",
+    "glycated_haemoglobin",
+    "glucose",
+    "hdl_cholesterol",
+    "triglycerides",
+    "wbc",
+    "BMI",
+    "waist"
+  ],
+  "training": "UK Biobank participants from English assessment centres (tier1 train)"
+}
